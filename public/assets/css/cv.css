@@ -1,0 +1,51 @@
+
+
+
+.sectionOne{
+  /* border:1px solid black; */
+  margin-top:5%;
+}
+
+
+.info{
+  /* border:10px solid rgb(244, 114, 114); */
+  background-color: #353535;
+  color:#fff;
+  padding-left:5% !important;
+  padding-right:5% !important;
+}
+
+.info img{
+  margin-top:10%;
+  margin-bottom:10%;
+}
+
+.info hr{
+  height:1px;
+  background-color:#fff;
+}
+
+.detail{
+  /* border:1px solid green; */
+  padding-top:2% !important;
+  padding-left:4% !important;
+  padding-right:5% !important;
+
+}
+
+.detail hr{
+  height:10px !important;
+}
+
+
+.propos{
+  margin-bottom:5%;
+}
+
+.date{
+  font-weight: bold;
+}
+
+.interet p {
+  font-weight: bold;
+}
